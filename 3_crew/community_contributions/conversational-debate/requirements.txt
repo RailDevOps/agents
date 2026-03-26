@@ -128,7 +128,7 @@ googleapis-common-protos==1.70.0
     # via
     #   opentelemetry-exporter-otlp-proto-grpc
     #   opentelemetry-exporter-otlp-proto-http
-gradio==5.38.0
+gradio==6.7.0
     # via debate-prep-ai (pyproject.toml)
 gradio-client==1.11.0
     # via gradio
@@ -305,7 +305,7 @@ opentelemetry-sdk==1.35.0
     #   opentelemetry-exporter-otlp-proto-http
 opentelemetry-semantic-conventions==0.56b0
     # via opentelemetry-sdk
-orjson==3.11.0
+orjson==3.11.6
     # via
     #   chromadb
     #   gradio
@@ -356,7 +356,7 @@ protobuf==6.31.1
     #   opentelemetry-proto
 pure-eval==0.2.3
     # via stack-data
-pyasn1==0.6.1
+pyasn1==0.6.3
     # via
     #   pyasn1-modules
     #   rsa
@@ -439,7 +439,7 @@ regex==2024.11.6
     # via
     #   crewai
     #   tiktoken
-requests==2.32.4
+requests==2.33.0
     # via
     #   huggingface-hub
     #   instructor
