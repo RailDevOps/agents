@@ -121,7 +121,7 @@ distro==1.9.0
     #   openai
 dnspython==2.7.0
     # via aioice
-ecdsa==0.19.1
+ecdsa==0.19.2
     # via sendgrid
 executing==2.2.0
     # via stack-data
@@ -507,7 +507,7 @@ regex==2024.11.6
     # via
     #   readabilipy
     #   tiktoken
-requests==2.32.4
+requests==2.33.0
     # via
     #   agents (pyproject.toml)
     #   azure-core

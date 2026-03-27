@@ -439,7 +439,7 @@ regex==2024.11.6
     # via
     #   crewai
     #   tiktoken
-requests==2.32.4
+requests==2.33.0
     # via
     #   huggingface-hub
     #   instructor
