@@ -82,7 +82,7 @@ coloredlogs==15.0.1
     # via onnxruntime
 crewai==0.148.0
     # via debate-prep-ai (pyproject.toml)
-cryptography==45.0.5
+cryptography==46.0.6
     # via pdfminer-six
 decorator==5.2.1
     # via ipython
@@ -439,7 +439,7 @@ regex==2024.11.6
     # via
     #   crewai
     #   tiktoken
-requests==2.32.4
+requests==2.33.0
     # via
     #   huggingface-hub
     #   instructor
