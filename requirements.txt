@@ -99,7 +99,7 @@ colorama==0.4.6
     # via griffe
 comm==0.2.2
     # via ipywidgets
-cryptography==45.0.4
+cryptography==46.0.6
     # via
     #   aiortc
     #   azure-identity
@@ -121,7 +121,7 @@ distro==1.9.0
     #   openai
 dnspython==2.7.0
     # via aioice
-ecdsa==0.19.1
+ecdsa==0.19.2
     # via sendgrid
 executing==2.2.0
     # via stack-data
@@ -244,7 +244,7 @@ langchain-community==0.3.24
     # via
     #   agents (pyproject.toml)
     #   langchain-experimental
-langchain-core==0.3.64
+langchain-core==1.2.22
     # via
     #   langchain
     #   langchain-anthropic
@@ -469,7 +469,7 @@ pymeta3==0.5.1
     # via pybars4
 pyopenssl==25.1.0
     # via aiortc
-pypdf==5.6.0
+pypdf==6.9.2
     # via agents (pyproject.toml)
 pypdf2==3.0.1
     # via agents (pyproject.toml)
@@ -507,7 +507,7 @@ regex==2024.11.6
     # via
     #   readabilipy
     #   tiktoken
-requests==2.32.4
+requests==2.33.0
     # via
     #   agents (pyproject.toml)
     #   azure-core
