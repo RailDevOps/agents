@@ -4,7 +4,7 @@ aiofiles==24.1.0
     # via gradio
 aiohappyeyeballs==2.6.1
     # via aiohttp
-aiohttp==3.12.14
+aiohttp==3.13.4
     # via
     #   instructor
     #   litellm
@@ -82,7 +82,7 @@ coloredlogs==15.0.1
     # via onnxruntime
 crewai==0.148.0
     # via debate-prep-ai (pyproject.toml)
-cryptography==45.0.5
+cryptography==46.0.7
     # via pdfminer-six
 decorator==5.2.1
     # via ipython
@@ -211,7 +211,7 @@ jsonschema-specifications==2025.4.1
     # via jsonschema
 kubernetes==33.1.0
     # via chromadb
-litellm==1.72.6
+litellm==1.83.0
     # via crewai
 markdown==3.8.2
     # via

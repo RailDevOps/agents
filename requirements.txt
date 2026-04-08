@@ -6,7 +6,7 @@ aiofiles==24.1.0
     #   gradio
 aiohappyeyeballs==2.6.1
     # via aiohttp
-aiohttp==3.12.12
+aiohttp==3.13.4
     # via
     #   langchain-community
     #   semantic-kernel
@@ -99,7 +99,7 @@ colorama==0.4.6
     # via griffe
 comm==0.2.2
     # via ipywidgets
-cryptography==45.0.4
+cryptography==46.0.7
     # via
     #   aiortc
     #   azure-identity
