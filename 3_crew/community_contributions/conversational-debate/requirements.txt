@@ -331,7 +331,7 @@ pdfminer-six==20250506
     # via pdfplumber
 pdfplumber==0.11.7
     # via crewai
-pillow==11.3.0
+pillow==12.2.0
     # via
     #   gradio
     #   pdfplumber
@@ -411,7 +411,7 @@ python-dotenv==1.1.1
     #   dotenv
     #   litellm
     #   uvicorn
-python-multipart==0.0.20
+python-multipart==0.0.26
     # via gradio
 pytz==2025.2
     # via pandas
@@ -547,7 +547,7 @@ urllib3==2.5.0
     # via
     #   kubernetes
     #   requests
-uv==0.8.0
+uv==0.11.6
     # via crewai
 uvicorn==0.35.0
     # via
