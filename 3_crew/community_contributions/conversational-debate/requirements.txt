@@ -211,7 +211,7 @@ jsonschema-specifications==2025.4.1
     # via jsonschema
 kubernetes==33.1.0
     # via chromadb
-litellm==1.72.6
+litellm==1.83.7
     # via crewai
 markdown==3.8.2
     # via
@@ -331,7 +331,7 @@ pdfminer-six==20250506
     # via pdfplumber
 pdfplumber==0.11.7
     # via crewai
-pillow==11.3.0
+pillow==12.2.0
     # via
     #   gradio
     #   pdfplumber
@@ -411,7 +411,7 @@ python-dotenv==1.1.1
     #   dotenv
     #   litellm
     #   uvicorn
-python-multipart==0.0.20
+python-multipart==0.0.27
     # via gradio
 pytz==2025.2
     # via pandas

@@ -132,7 +132,7 @@ parse==1.20.2
 parso==0.8.4
 pathable==0.4.4
 pexpect==4.9.0
-pillow==11.2.1
+pillow==12.2.0
 platformdirs==4.3.8
 playwright==1.52.0
 plotly==6.1.2
@@ -162,7 +162,7 @@ pypdf2==3.0.1
 python-dateutil==2.9.0.post0
 python-dotenv==1.1.1
 python-http-client==3.3.7
-python-multipart==0.0.20
+python-multipart==0.0.27
 pytz==2025.2
 pyyaml==6.0.2
 pyzmq==27.0.0
